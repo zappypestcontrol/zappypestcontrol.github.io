@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Request Received | Zappy Pest Control</title>
+    <meta
+      name="description"
+      content="Thank you for contacting Zappy Pest Control. We will follow up about your pest control request."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="top-offer">
+      <span>Free inspections and estimates</span>
+      <span>Ask about same-day availability</span>
+      <a href="tel:+19722590212">Call (972) 259-0212</a>
+    </div>
+
+    <header class="site-header">
+      <a aria-label='Zappy Pest Control home' class='brand' href='./'>
+        <span class="brand-mark">Z</span>
+        <span class="brand-text">
+          <strong>Zappy</strong>
+          <small>Pest Control</small>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href='./#services'>Services</a>
+        <a href='./#get-started'>Plans</a>
+        <a href='./#why'>Why Zappy</a>
+        <a href='./#contact'>Contact</a>
+      </nav>
+      <a class="header-call" href="tel:+19722590212">Call Now</a>
+    </header>
+
+    <main>
+      <section class="section thank-you">
+        <div class="thank-you-card">
+          <span class="success-mark">✓</span>
+          <p class="eyebrow">Quote Request Received</p>
+          <h1>Thanks for reaching out to Zappy Pest Control.</h1>
+          <p>
+            Your request has been submitted successfully. A local Zappy team member
+            will review your message and follow up about your pest control quote.
+          </p>
+          <div class="next-steps">
+            <div>
+              <strong>Need faster help?</strong>
+              <span>Call or text us directly at (972) 259-0212.</span>
+            </div>
+            <div>
+              <strong>Serving DFW</strong>
+              <span>Dallas, Fort Worth, Irving, Arlington, Plano, Garland, and nearby communities.</span>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="tel:+19722590212">Call (972) 259-0212</a>
+            <a class='button outline' href='./'>Back to Home</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Zappy Pest Control. All rights reserved.</p>
+      <p>Serving Dallas-Fort Worth | <a href="tel:+19722590212">(972) 259-0212</a> | <a href="mailto:zappypestcontrol@gmail.com">zappypestcontrol@gmail.com</a></p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
